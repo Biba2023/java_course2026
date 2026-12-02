@@ -7,7 +7,6 @@ import java.util.Optional;
 
 public class LoggingDataServiceDecorator extends DataServiceDecorator {
     private final LogSink logSink;
-
     public LoggingDataServiceDecorator(DataService delegate, LogSink logSink) {
         super(delegate);
         this.logSink = Objects.requireNonNull(logSink);
